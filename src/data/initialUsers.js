@@ -55,7 +55,7 @@ export const INITIAL_USERS = [
   {
     id: 'user-student-1',
     email: 'student@eventsphere.edu',
-    name: 'Aarav Patel',
+    name: 'Deepak Patel',
     role: 'Normal User',
     avatar: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=200&auto=format&fit=crop&q=80',
     title: '3rd Year Computer Science Student',

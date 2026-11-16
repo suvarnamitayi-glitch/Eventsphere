@@ -88,7 +88,7 @@ export default function HomePage({
                 <Search className="w-4 h-4 text-slate-400 shrink-0" />
                 <input
                   type="text"
-                  placeholder="Search hackathons, cultural fests, sports, workshops..."
+                  placeholder="Search events..., cultural fests, sports, workshops..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   className="w-full text-xs sm:text-sm bg-transparent focus:outline-none text-slate-800 placeholder-slate-400 font-medium"
