@@ -254,3 +254,4 @@ For a live college presentation, follow this verified 10-step lifecycle:
 - **Project:** EventSphere – Community-Based Local Event Discovery and Validation
 - **Domain:** Web Engineering, Crowdsourced Trust Systems & Information Security
 - **Target Audience:** Engineering College Campus Community & Local Neighborhoods
+Team EventSphere Project
